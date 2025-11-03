@@ -1,0 +1,4 @@
+         app  iteration  avg(loadTime_ms)  avg(domContentLoaded_ms)  avg(firstContentfulPaint_ms)  avg(transferSize_kb)  avg(resourceCount)  avg(jsHeapSize_mb)
+    htmx-app         10            104.24                     87.29                        120.61                14.491                 3.1               1.603
+ vue-islands         10            446.05                    414.73                        479.11               303.991               201.1               7.108
+vue-standard         10            452.32                    415.56                        485.87               287.894               144.1               7.210

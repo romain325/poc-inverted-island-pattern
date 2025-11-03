@@ -1,0 +1,13 @@
+{
+  "name": "poc-inverted-island",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:vue-standard": "cd vue-standard && npm run dev",
+    "dev:vue-optimized": "cd vue-optimized && npm run dev",
+    "dev:vue-islands": "cd vue-islands && npm run dev",
+    "dev:htmx": "cd htmx-app && npm run dev",
+    "build:all": "cd vue-standard && npm run build && cd ../vue-optimized && npm run build && cd ../vue-islands && npm run build && cd ../htmx-app && npm run build",
+    "benchmark": "cd benchmark && npm run benchmark"
+  }
+}

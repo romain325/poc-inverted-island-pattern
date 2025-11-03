@@ -1,0 +1,19 @@
+{
+  "name": "@poc/api-client",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "generate": "openapi-generator-cli generate -i openapi.json -g typescript-fetch -o ./src/generated --additional-properties=supportsES6=true,typescriptThreePlus=true,useSingleRequestParameter=true",
+    "build": "tsc",
+    "clean": "rm -rf src/generated dist"
+  },
+  "devDependencies": {
+    "@openapitools/openapi-generator-cli": "^2.15.3",
+    "typescript": "^5.6.3"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}

@@ -1,0 +1,31 @@
+<div class="detail-content">
+  <h2>{{ name }}</h2>
+
+  <div class="stats-grid">
+    <div class="stat-item">
+      <strong>Category</strong>
+      {{ equipment_category.name }}
+    </div>
+    {{#cost}}
+    <div class="stat-item">
+      <strong>Cost</strong>
+      {{ cost.quantity }} {{ cost.unit }}
+    </div>
+    {{/cost}}
+    {{#weight}}
+    <div class="stat-item">
+      <strong>Weight</strong>
+      {{ weight }} lb
+    </div>
+    {{/weight}}
+  </div>
+
+  {{#desc}}
+  <div class="detail-section">
+    <h3>Description</h3>
+    {{#desc}}
+    <p>{{ . }}</p>
+    {{/desc}}
+  </div>
+  {{/desc}}
+</div>

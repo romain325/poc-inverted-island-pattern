@@ -1,0 +1,55 @@
+<div class="detail-content">
+  <h2>{{ name }}</h2>
+
+  <div class="stats-grid">
+    <div class="stat-item">
+      <strong>Level</strong>
+      {{#isCantrip}}Cantrip{{/isCantrip}}{{^isCantrip}}Level {{ level }}{{/isCantrip}}
+    </div>
+    <div class="stat-item">
+      <strong>School</strong>
+      {{ school.name }}
+    </div>
+    <div class="stat-item">
+      <strong>Casting Time</strong>
+      {{ casting_time }}
+    </div>
+    <div class="stat-item">
+      <strong>Range</strong>
+      {{ range }}
+    </div>
+    <div class="stat-item">
+      <strong>Duration</strong>
+      {{ duration }}
+    </div>
+    <div class="stat-item">
+      <strong>Components</strong>
+      {{ componentsText }}
+    </div>
+  </div>
+
+  {{#desc}}
+  <div class="detail-section">
+    <h3>Description</h3>
+    {{#desc}}
+    <p>{{ . }}</p>
+    {{/desc}}
+  </div>
+  {{/desc}}
+
+  {{#higher_level}}
+  <div class="detail-section">
+    <h3>At Higher Levels</h3>
+    {{#higher_level}}
+    <p>{{ . }}</p>
+    {{/higher_level}}
+  </div>
+  {{/higher_level}}
+
+  {{#classes}}
+  <div class="detail-section">
+    <h3>Classes</h3>
+    <p>{{ classesText }}</p>
+  </div>
+  {{/classes}}
+</div>

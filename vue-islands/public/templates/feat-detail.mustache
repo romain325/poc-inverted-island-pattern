@@ -1,0 +1,21 @@
+<div class="detail-content">
+  <h2>{{ name }}</h2>
+
+  {{#desc}}
+  <div class="detail-section">
+    <h3>Description</h3>
+    {{#desc}}
+    <p>{{ . }}</p>
+    {{/desc}}
+  </div>
+  {{/desc}}
+
+  {{#prerequisites}}
+  <div class="detail-section">
+    <h3>Prerequisites</h3>
+    {{#prerequisites}}
+    <p>{{ ability_score.name }}: {{ minimum_score }}</p>
+    {{/prerequisites}}
+  </div>
+  {{/prerequisites}}
+</div>

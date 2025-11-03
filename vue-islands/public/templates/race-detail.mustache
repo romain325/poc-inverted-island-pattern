@@ -1,0 +1,32 @@
+<div class="detail-content">
+  <h2>{{ name }}</h2>
+
+  <div class="stats-grid">
+    <div class="stat-item">
+      <strong>Speed</strong>
+      {{ speed }} ft
+    </div>
+    <div class="stat-item">
+      <strong>Size</strong>
+      {{ size }}
+    </div>
+    <div class="stat-item">
+      <strong>Alignment</strong>
+      {{ alignment }}
+    </div>
+  </div>
+
+  {{#ability_bonuses}}
+  <div class="detail-section">
+    <h3>Ability Score Increase</h3>
+    <p>{{ abilityBonusesText }}</p>
+  </div>
+  {{/ability_bonuses}}
+
+  {{#traits}}
+  <div class="detail-section">
+    <h3>Traits</h3>
+    <p>{{ traitsText }}</p>
+  </div>
+  {{/traits}}
+</div>

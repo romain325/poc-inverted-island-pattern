@@ -1,0 +1,30 @@
+<div class="detail-content">
+  <h2>{{ name }}</h2>
+
+  <div class="stats-grid">
+    <div class="stat-item">
+      <strong>Hit Die</strong>
+      d{{ hit_die }}
+    </div>
+    {{#spellcasting}}
+    <div class="stat-item">
+      <strong>Spellcasting Ability</strong>
+      {{ spellcasting.spellcasting_ability.name }}
+    </div>
+    {{/spellcasting}}
+  </div>
+
+  {{#proficiencies}}
+  <div class="detail-section">
+    <h3>Proficiencies</h3>
+    <p>{{ proficienciesText }}</p>
+  </div>
+  {{/proficiencies}}
+
+  {{#saving_throws}}
+  <div class="detail-section">
+    <h3>Saving Throws</h3>
+    <p>{{ savingThrowsText }}</p>
+  </div>
+  {{/saving_throws}}
+</div>
